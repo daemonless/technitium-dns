@@ -1,0 +1,5 @@
+#!/bin/sh
+# Start Technitium DNS Server using /config for persistent state and logs.
+
+cd /app || exit 1
+exec dotnet /app/DnsServerApp.dll --portable-app /config "$@"

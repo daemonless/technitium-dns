@@ -1,0 +1,25 @@
+# dbuild configuration file
+# Full reference: https://github.com/daemonless/dbuild
+
+build:
+  # dotnet 10.0 is currently published on FreeBSD:15:amd64/latest (absent on quarterly and aarch64/latest).
+  architectures:
+    - amd64
+  variants:
+    - tag: latest
+      containerfile: Containerfile
+      default: true
+      tag_desc: "Built from latest upstream Technitium DNS Server release on FreeBSD 15-latest."
+      args:
+        BASE_VERSION: "15-latest"
+
+cit:
+  mode: screenshot
+  port: 5380
+  health: /api/dnsClient/healthCheck
+  screenshot_wait: 5
+  # Technitium binds :53 (privileged port <1024 on FreeBSD), so it runs as root.
+  puid: false
+  ready: "was started successfully"
+  annotations:
+    - "org.freebsd.jail.allow.mlock=true"
