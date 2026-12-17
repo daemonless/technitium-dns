@@ -1,0 +1,496 @@
+{
+  "generated": "2026-12-17T00:46:50Z",
+  "image": "technitium-dns",
+  "tags": {
+    "latest": {
+      "app_version": "v15.6.2",
+      "arch": "amd64",
+      "generated": "2026-12-17T00:46:02Z",
+      "packages": {
+        "dotnet": [
+          {
+            "name": "BouncyCastle.Cryptography",
+            "purl": "",
+            "version": "2.7.0"
+          },
+          {
+            "name": "DnsServer",
+            "purl": "",
+            "version": "15.6.2"
+          },
+          {
+            "name": "DnsServerApp",
+            "purl": "",
+            "version": "15.6.2"
+          },
+          {
+            "name": "DnsServerCore.ApplicationCommon",
+            "purl": "",
+            "version": "10.2.0"
+          },
+          {
+            "name": "DnsServerCore.HttpApi",
+            "purl": "",
+            "version": "4.1.1"
+          },
+          {
+            "name": "Microsoft.AspNetCore.App.Runtime.freebsd.15-x64",
+            "purl": "",
+            "version": "10.0.15"
+          },
+          {
+            "name": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+            "purl": "",
+            "version": "10.0.13"
+          },
+          {
+            "name": "Microsoft.Bcl.Cryptography",
+            "purl": "",
+            "version": "10.0.2"
+          },
+          {
+            "name": "Microsoft.IdentityModel.Abstractions",
+            "purl": "",
+            "version": "8.19.2"
+          },
+          {
+            "name": "Microsoft.IdentityModel.JsonWebTokens",
+            "purl": "",
+            "version": "8.19.2"
+          },
+          {
+            "name": "Microsoft.IdentityModel.Logging",
+            "purl": "",
+            "version": "8.19.2"
+          },
+          {
+            "name": "Microsoft.IdentityModel.Protocols",
+            "purl": "",
+            "version": "8.19.2"
+          },
+          {
+            "name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+            "purl": "",
+            "version": "8.19.2"
+          },
+          {
+            "name": "Microsoft.IdentityModel.Tokens",
+            "purl": "",
+            "version": "8.19.2"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Runtime.freebsd.15-x64",
+            "purl": "",
+            "version": "10.0.15"
+          },
+          {
+            "name": "Microsoft.Win32.SystemEvents",
+            "purl": "",
+            "version": "6.0.0"
+          },
+          {
+            "name": "QRCoder",
+            "purl": "",
+            "version": "1.8.1"
+          },
+          {
+            "name": "System.DirectoryServices.Protocols",
+            "purl": "",
+            "version": "10.0.13"
+          },
+          {
+            "name": "System.Drawing.Common",
+            "purl": "",
+            "version": "6.0.0"
+          },
+          {
+            "name": "System.IdentityModel.Tokens.Jwt",
+            "purl": "",
+            "version": "8.19.2"
+          }
+        ],
+        "freebsd": [
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-audit-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-blocklist",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-bzip2-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-certctl",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-clibs",
+            "version": "15.1p4"
+          },
+          {
+            "licenses": [
+              "CDDL-1.0"
+            ],
+            "name": "FreeBSD-ctf-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD-3-Clause"
+            ],
+            "name": "FreeBSD-dhclient",
+            "version": "15.1p4"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-fetch",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-kerberos-lib",
+            "version": "15.1p8"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libarchive",
+            "version": "15.1p7"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libbsdstat",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libcasper",
+            "version": "15.1p4"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libexecinfo",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libldns",
+            "version": "15.1p7"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libmagic",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libucl",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-locales",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-mtree",
+            "version": "15.1p2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-ncurses-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-openssl",
+            "version": "15.1p7"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-openssl-lib",
+            "version": "15.1p7"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-pam-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-pkg-bootstrap",
+            "version": "15.1p7"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-rc",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-resolvconf",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-runtime",
+            "version": "15.1p8"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-tcpd",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-ufs-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-utilities",
+            "version": "15.1p8"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-xz-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "CDDL-1.0"
+            ],
+            "name": "FreeBSD-zfs-lib",
+            "version": "15.1p7"
+          },
+          {
+            "licenses": [
+              "Zlib"
+            ],
+            "name": "FreeBSD-zlib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "PD"
+            ],
+            "name": "FreeBSD-zoneinfo",
+            "version": "15.1p7"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-zstd-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "brotli",
+            "version": "1.2.1_2,1"
+          },
+          {
+            "licenses": [
+              "MPL20"
+            ],
+            "name": "ca_root_nss",
+            "version": "3.135"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "dotnet",
+            "version": "10.0.15"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "dotnet-host",
+            "version": "10.0.15"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "GPLv3+",
+              "LGPL21+"
+            ],
+            "name": "gettext-runtime",
+            "version": "1.0_2"
+          },
+          {
+            "licenses": [
+              "BSD-3-Clause",
+              "Unicode-3.0"
+            ],
+            "name": "icu",
+            "version": "76.1_1,1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "indexinfo",
+            "version": "0.3.1_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "jq",
+            "version": "1.8.2_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "krb5",
+            "version": "1.22.3_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libinotify",
+            "version": "20240724_3"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libunwind-devel",
+            "version": "g20261130"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "oniguruma",
+            "version": "6.9.10_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg",
+            "version": "2.9.4"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
+          },
+          {
+            "licenses": [
+              "GPLv3"
+            ],
+            "name": "readline",
+            "version": "8.3.6_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "terminfo-db",
+            "version": "20250719"
+          }
+        ],
+        "go": [],
+        "java": [],
+        "node": [],
+        "php": [],
+        "python": [],
+        "ruby": [],
+        "rust": []
+      },
+      "source": "upstream",
+      "summary": {
+        "dotnet": 20,
+        "freebsd": 51,
+        "go": 0,
+        "java": 0,
+        "node": 0,
+        "php": 0,
+        "python": 0,
+        "ruby": 0,
+        "rust": 0,
+        "total": 71
+      }
+    }
+  }
+}
