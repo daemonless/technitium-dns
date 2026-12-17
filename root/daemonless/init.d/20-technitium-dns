@@ -1,0 +1,5 @@
+#!/bin/sh
+# Ensure the persistent config directory exists before Technitium starts.
+set -e
+
+mkdir -p /config

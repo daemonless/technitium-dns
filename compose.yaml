@@ -1,0 +1,75 @@
+name: technitium-dns
+
+x-daemonless:
+  title: "Technitium DNS Server"
+  icon: ":material-dns:"
+  category: "Networking"
+  description: "Authoritative and recursive DNS server with network-wide ad blocking, DNS-over-HTTPS, DNS-over-TLS, built-in DHCP, and a web console."
+  upstream_url: "https://github.com/TechnitiumSoftware/DnsServer"
+  web_url: "https://technitium.com/dns/"
+  user: "root"
+  mlock: true
+  upstream_binary: false
+  community: "Discord:https://discord.gg/Kb9tkhecZT"
+  appjail: true
+
+  docs:
+    env:
+      TZ: "Timezone for the container"
+      DNS_SERVER_DOMAIN:
+        desc: "Primary FQDN used by the DNS server on initial setup"
+        default: ""
+        level: options
+        optional: true
+      DNS_SERVER_ADMIN_PASSWORD:
+        desc: "Initial web console admin password (first start before dns.config exists)"
+        default: ""
+        level: options
+        optional: true
+    volumes:
+      /config: "Configuration, zones, blocklists, and logs"
+    ports:
+      5380: "Web Console (HTTP)"
+      53: "DNS (TCP and UDP)"
+      53443: "Web Console (HTTPS)"
+      853: "DNS-over-TLS (TCP)"
+      8053: "DNS-over-HTTP (behind reverse proxy)"
+
+  notes: |
+    ## First-run configuration
+
+    Technitium stores configuration, zone files, blocklists, and logs under
+    `/config`. Environment variables such as `DNS_SERVER_DOMAIN`,
+    `DNS_SERVER_ADMIN_PASSWORD`, `DNS_SERVER_ADMIN_PASSWORD_FILE`, and
+    `DNS_SERVER_FORWARDERS` are applied only on initial boot before
+    `/config/dns.config` exists; see upstream
+    [DockerEnvironmentVariables.md](https://github.com/TechnitiumSoftware/DnsServer/blob/master/DockerEnvironmentVariables.md)
+    for the full list.
+
+    Standard DNS (`53/tcp`, `53/udp`), DNS-over-TLS (`853/tcp`), DNS-over-HTTPS
+    (`443/tcp`), DNS-over-HTTP (`8053/tcp`), and the web console (`5380/tcp`,
+    `53443/tcp`) work natively. DNS-over-QUIC and HTTP/3 require `libmsquic`,
+    which is not packaged on FreeBSD.
+
+services:
+  technitium-dns:
+    image: ghcr.io/daemonless/technitium-dns:latest
+    container_name: technitium-dns
+    restart: unless-stopped
+
+    annotations:
+      org.freebsd.jail.allow.mlock: "true"
+
+    environment:
+      - TZ=UTC
+
+    volumes:
+      - /path/to/containers/technitium-dns:/config
+
+    ports:
+      - "5380:5380"
+      - "53:53"
+      - "53:53/udp"
+      - "53443:53443"
+      - "853:853"
+      - "8053:8053"
